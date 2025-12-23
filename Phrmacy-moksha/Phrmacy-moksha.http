@@ -1,0 +1,6 @@
+@Phrmacy_moksha_HostAddress = http://localhost:5111
+
+GET {{Phrmacy_moksha_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
